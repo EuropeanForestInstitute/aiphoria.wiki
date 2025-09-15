@@ -1,2 +1,2 @@
-[[Home|aiphoria-home.md]]
-[[Funding|Funding.md]]
+[[Home|aiphoria-home.md]]<br/>
+[[Funding|Funding.md]]<br/>
