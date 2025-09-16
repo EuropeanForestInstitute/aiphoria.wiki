@@ -354,3 +354,6 @@ In the example scenario there is one alternative scenario ("Reduce sawmilling re
 Value for flow between Sawmilling:FI and Residues:FI will be changed by -50% during the years 2025 - 2030 in linear fashion.<br>
 Function type **Linear** means that the flow value will be interpolated between the values in 2025 and 2030. Because
 this rule is targeting absolute flow then that flow value will change from 10 Mm3 SWE to 5 Mm3 SWE in that time.
+
+Previous part: [[Part 2 Example scenario settings]]
+

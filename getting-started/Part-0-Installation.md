@@ -4,8 +4,8 @@
 All the following steps assumes that the Python is already installed and path / environment variables are properly set.
 Tested in Windows 10 / Windows 11 / Ubuntu 24.04.<br>
 These instruction steps are for command line / shell and does not cover how to do this in IDE (for example VS Code, PyCharm).
----
 
+---
 ## 1. Download or clone the repository
 You can clone the repository using git or download the compressed repository as ZIP.
 
@@ -84,4 +84,5 @@ If alternative scenarios are defined in data file (check sheet "Scenarios" in ex
 
 In the next part we go through the example scenario step-by-step and explain what happens in each step.<br> 
 <br>
-Next part: [Part 1 - Example scenario explained](Part_1_-_Example_scenario_explained.md)
+Next part: [[Part 1 Example scenario explained]]
+

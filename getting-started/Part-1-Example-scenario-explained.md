@@ -748,5 +748,5 @@ log("Finished in {:.2f}s".format(time_total_in_secs))
 
 Now that we have done gone through each step let's move next part where we go through the settings
 
-Next part: [Part 2 - Example scenario settings](Part_2_-_Example_scenario_settings.md)<br>
-Previous part: [Part 0 - Installation](Part_0_-_Installation.md)<br>
+Next part: [[Part 2 Example scenario settings]]<br>
+Previous part: [[Part 0 Installation]]<br>

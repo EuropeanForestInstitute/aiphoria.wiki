@@ -39,5 +39,5 @@ Example scenario file has the same descriptions as seen here: that file can be u
 
 In the next part we look into how data is defined in scenario file.<br>
 
-Next part: [Part 3 - Defining data for scenario](Part_3_-_Defining_data_for_scenario.md)<br>
-Previous part: [Part 1 - Example scenario explained](Part_1_-_Example_scenario_explained.md)<br>
+Next part: [[Part 3 Defining data for scenario]]<br>
+Previous part: [[Part 1 Example scenario explained]]<br>
