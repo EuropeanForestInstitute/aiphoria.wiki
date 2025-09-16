@@ -1,3 +1,5 @@
+# Parameters
+
 Let's go through the settings in the example scenario file.
 > NOTE: This is not comprehensive list of parameters. <br>
 > Names of all parameters can be found in file **core/parameters.py**
