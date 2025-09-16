@@ -12,7 +12,7 @@ Now let's go through the example scenario step-by-step and investigate what's ha
 > It creates Python file with the same name as the target file.<br>
 > Now it's easy to run this script in shell/command prompt without the need of IDE.
 
-## Step 0: Import all the necessary libraries
+# Step 0: Import all the necessary libraries
 These are libraries that aiphoria depends on so let's import all the required libraries.
 During this step also current working directory is set so that the output files are generated to correct directory.
 
@@ -44,7 +44,7 @@ setup_odym_directories()
 create_output_directory(os.path.join(os.getcwd(), "output"))
 ```
 
-## Step 1: Build results using the Excel file
+# Step 1: Build results using the Excel file
 In this step scenario file (= user-defined Excel file) is loaded and Builder does the following:
 1) Loads scenario file
 2) Checks that all necessary parameters for scenario are defined
@@ -71,7 +71,7 @@ model_params, scenarios, color_definitions = builder.build_results(filename)
 ```
 -----
 
-## Step 2: Create network graphs for scenarios
+# Step 2: Create network graphs for scenarios
 After building the scenarios all the necessary computations are done: inflows and outflows for both processes and flows are now calculated for every year.
 Now it's possible to generate visualizations to help understand the results.<br>
 <br>
@@ -117,7 +117,7 @@ if model_params[ParameterName.CreateNetworkGraphs]:
 ```
 -----
 
-## Step 3: Export scenario results to files
+# Step 3: Export scenario results to files
 In this steps scenario results to exported as CSV files for processes, flows, and stocks and are placed to scenario output directiories inside "output"-directory.
 ```
 # ***************************************************************************
@@ -171,7 +171,7 @@ sys.stdout.flush()
 ```
 -----
 
-## 4: Build dynamic stock results for each Scenario and visualize results
+# Step 4: Build dynamic stock results for each Scenario and visualize results
 In this step graphs related to stock development are generated. Results are saved as SVG to their scenario output directories.
 Graphs are generated for baseline value and for each indicator value stock has:
 - Stock by cohort
@@ -403,7 +403,7 @@ sys.stderr.flush()
 ```
 -----
 
-## Step 5: Convert the carbon stocks to CO2 removals
+# Step 5: Convert the carbon stocks to CO2 removals
 In this step stock carbon removals are calculated. Plots are automatically generated for every dynamic stock.
 > NOTE: Automatically showing carbon removal plots can be toggled off from scenario file by setting **show_plots** to **FALSE**
 
@@ -601,7 +601,7 @@ if baseline_name in all_scenario_results:
 ```
 -----
 
-## Step 6: (Optional) Visualize inflows per year to selected processes
+# Step 6: (Optional) Visualize inflows per year to selected processes
 During this step process inflow visualizations are generated.<br>
 This can be changed in the settings file and can be left empty if you want to skip this step.<br>
 Result graphs saved to scenario output directory.
@@ -695,7 +695,7 @@ for scenario in scenarios:
 ```
 -----
 
-## Step 7: Create Sankey graph visualizations for each scenario 
+# Step 7: Create Sankey graph visualizations for each scenario 
 This is last step where Sankey graphs are generated for every scenario.<br>
 Results are HTML files with interactive Sankey graphs and contains data for every year defined in settings file.
 > NOTE: This step can be toggled off by setting parameter **create_sankey_charts** to **FALSE**
