@@ -30,7 +30,7 @@ These sheet names can be changed using parameters:
 
 ---
 ## Processes-sheet
-![Processes-sheet](sheet_processes.png)
+[[sheet_processes.png]]
 
 In this sheet you define process properties (e.g. name, transformation stage, stock type)<br>
 
@@ -117,7 +117,7 @@ The most important columns in the example scenario file are as follows:
 
 ---
 ## Flows-sheet
-![Sheet processes](sheet_flows.png)
+[[sheet_flows.png]]
 
 In this sheet you can define data for flows used in scenario.<br>
 Each year represents separate graphs and only flows that have the same year are part of that graph.<br>
@@ -239,11 +239,11 @@ Relative flows represent unknown values and shares (as fraction of available out
 > All total relative outflows from "Refining" is therefore 77 Mt.<br>
 > The relative flow value is the share of that value = 77 Mt * 100% = 77 Mt<br>
 > 
-> ![Example of relative flows](example_rel_flows.png)
+> [[example_rel_flows.png]]
 
 ---
 ## Process positions - sheet
-![Sheet for process positions](sheet_process_positions.png)
+[[sheet_process_positions.png]]
 
 In this sheet you can define process positions for Sankey chart for every year.<br>
 Process X and Y position values must in normalized form (in range 0. ... 1.0).<br>
@@ -255,13 +255,13 @@ Using normalized position values allows process positioning in Sankey graph to b
 > 2) Clicking the button "Copy all position to clipboard"<br>
 > 3) Select cell A1 in "Process positions" sheet and paste the results
 > 
-> ![Example of copying all process positions](example_copy_positions.png)
+> [[example_copy_positions.png]]
 
 ---
 ## Scenarios-sheet
 
 In this sheet you can define alternative scenarios by introducing flow variations to the baseline scenario and that way create new scenarios during run-time.<br>
-![Sheet-scenarios](sheet_scenarios.png)
+[[sheet_scenarios.png]]
 
 > NOTE: Alternative scenario means a baseline scenario that has been
 > changed in some way, for example source flows are reduced by 50%.
@@ -339,7 +339,7 @@ This configuration will create alternative scenarios so total of 3 scenarios are
 
 > NOTE: Baseline scenario is always created with the name "Baseline" to output directory 
 
-![Scenarios-example](example_scenarios.png)
+[[example_scenarios.png]]
 
 Processing order during run-time is as follows:
 1) Solve baseline scenario
