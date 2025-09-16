@@ -1,5 +1,3 @@
-# Part 0 - Installation
-
 ## Prerequisites
 - Python 3.9+
 

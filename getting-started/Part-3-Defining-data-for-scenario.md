@@ -1,5 +1,3 @@
-# Part 2 - Defining data for scenario
-
 aiphoria uses Excel files for storing scenario data. Main benefits for using Excel workbook is
 - Keeping file count at minimum = only one settings file 
 - Allows storing all required data within one file = one sheet for one type of data

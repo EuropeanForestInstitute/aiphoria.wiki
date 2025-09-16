@@ -1,5 +1,3 @@
-# Part 1 - Example scenario explained
-
 This tutorial guides you how to run example scenario and what results are produced.<br>
 
 Now let's go through the example scenario step-by-step and investigate what's happening at each step.
