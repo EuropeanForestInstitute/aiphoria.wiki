@@ -29,7 +29,7 @@ These sheet names can be changed using parameters:
 | Colors            | sheet_name_colors            |
 
 ---
-## Processes-sheet
+# Processes-sheet
 [[sheet_processes.png]]
 
 In this sheet you define process properties (e.g. name, transformation stage, stock type)<br>
@@ -116,7 +116,7 @@ The most important columns in the example scenario file are as follows:
 > For example with "Fixed" distribution type this is easy to see because lifetime works as a delay so that the inflows and outflowing from the process after the lifetime amount of years.
 
 ---
-## Flows-sheet
+# Flows-sheet
 [[sheet_flows.png]]
 
 In this sheet you can define data for flows used in scenario.<br>
@@ -150,12 +150,11 @@ Here is breakdown of columns in Flows-sheet:
   - NOTE: Must match with the name for process ID defined in Process-sheet
 <br><br>
 - Column F - Transformation stage (for target process)
-- Target process transformation stage
-  - Name of the target process transformation stage
-  - NOTE: Must match with the transformation stage defined for process in Processes-sheet
-  - NOTE: Excel XLOOKUP-function is used to get data from Processes-sheet using value in Source ID-column  
-<br>
-<br>
+  - Target process transformation stage
+    - Name of the target process transformation stage
+    - NOTE: Must match with the transformation stage defined for process in Processes-sheet
+    - NOTE: Excel XLOOKUP-function is used to get data from Processes-sheet using value in Source ID-column  
+<br><br>
 - Column G - Target process location
   - Target process location
   - NOTE: Must match with the location for process ID defined in Processes-sheet 
@@ -213,15 +212,15 @@ Here is breakdown of columns in Flows-sheet:
 
 
 ---
-### Background about flows
+## Background about flows
 Flows represent one-way connection between processes and each flow will have source process and target process. There are two types of flows:
 * absolute flows
 * relative flows
 
-### Absolute flow
+## Absolute flow
 Absolute flows represent constant values: these values are known before solving the system.<br>
 
-### Relative flow
+## Relative flow
 Relative flows represent unknown values and shares (as fraction of available outflow) that depends on other parts of the system.<br>
 
 > NOTE: Relative flow should have value between 0 and 100%. Total sum of all relative outflows for one process should be 100%.
@@ -242,7 +241,7 @@ Relative flows represent unknown values and shares (as fraction of available out
 > [[example_rel_flows.png]]
 
 ---
-## Process positions - sheet
+# Process positions - sheet
 [[sheet_process_positions.png]]
 
 In this sheet you can define process positions for Sankey chart for every year.<br>
@@ -258,7 +257,7 @@ Using normalized position values allows process positioning in Sankey graph to b
 > [[example_copy_positions.png]]
 
 ---
-## Scenarios-sheet
+# Scenarios-sheet
 
 In this sheet you can define alternative scenarios by introducing flow variations to the baseline scenario and that way create new scenarios during run-time.<br>
 [[sheet_scenarios.png]]
@@ -273,7 +272,7 @@ Flow modifications are localized to one process and has some requirements:
 - The opposite target flow is sibling outflow of the targeted flow
   - Sibling outflow is a flow that is also outflow from source process but can target other processes
 
-### How to use
+## How to use
 Depending on the target fow type (absolute or relative), flow value can can be changed by either
 - a) absolute value e.g. +10 units
 - b) relative value e.g. +50% units
@@ -319,7 +318,7 @@ Here is breakdown of columns in Scenarios-sheet:
   - NOTE: If these columns are empty then opposite change is applied to all sibling outflows
 
 
-### Background
+## Background
 
 Alternative scenarios are introduced by giving name for the flow modification in Scenarios-sheet: all rows using the same scenario name belong to the same scenario.<br>
 Flow data as it is in Excel file represents the baseline scenario and alternative scenarios are dynamically created in run-time by applying flow modifications on top of baseline scenario.<br>
@@ -349,7 +348,7 @@ Processing order during run-time is as follows:
    - Solve new alternative scenario
   
 
-### Scenario example
+## Scenario example
 In the example scenario there is one alternative scenario ("Reduce sawmilling residues by 50%") so let's break down how it works:<br>
 Value for flow between Sawmilling:FI and Residues:FI will be changed by -50% during the years 2025 - 2030 in linear fashion.<br>
 Function type **Linear** means that the flow value will be interpolated between the values in 2025 and 2030. Because
