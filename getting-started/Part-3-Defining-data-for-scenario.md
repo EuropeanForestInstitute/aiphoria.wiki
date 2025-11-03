@@ -97,18 +97,15 @@ The most important columns in the example scenario file are as follows:
 <br><br>
 - Column P - Normalized X
   - Process normalized X position, can be left empty
-  - This is overridden by position defined in Process position -sheet
-  - <span style="color: red">TODO: Check if this is true</span>
+  - NOTE: If "Process position"-sheet is defined then uses process position from that sheet
 <br><br>
 - Column Q - Normalized Y
   - Process normalized Y position, can be left empty
   - This is overridden by position defined in Process position -sheet
-  - <span style="color: red">TODO: Check if this is true</span>
+  - NOTE: If "Process position"-sheet is defined then uses process position from that sheet
 <br><br>
 - Column R - Label shown in graph
   - Process label shown in network graph and in Sankey chart 
-  - This is overridden by position defined in Process position -sheet
-  - <span style="color: red">TODO: Check if this is true</span>
 <br><br>
     
 > NOTE: Processes with lifetime = 0 are processes where inflow and outflow happens during the same timestep and therefore those are not stocks.<br>
@@ -310,7 +307,11 @@ Here is breakdown of columns in Scenarios-sheet:
       - Linear
       - Exponential
       - Sigmoid
-- Column J - Target process ID (where the opposite change is applied)
+- Column J - Apply to targets
+  - Should apply flow modification also to target flows (either siblings or target flows defined)?
+  - Defaults to TRUE
+  - NOTE: This can be used to only modify source-to-target flow without applying changes to other flows
+- Column K - Target process ID (where the opposite change is applied)
   - Must be sibling outflows from the same source process where target value is applied 
   - There could be multiple of these columns defined: these columns contains process ID where the opposite effect is applied,
     otherwise introducing changes to system would cause mass imbalance to system and that would appear is missing or unreported flows.
