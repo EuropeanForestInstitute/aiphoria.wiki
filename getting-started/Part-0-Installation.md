@@ -5,30 +5,15 @@ All the following steps assumes that the Python is already installed and path / 
 Tested in Windows 10 / Windows 11 / Ubuntu 24.04.<br>
 These instruction steps are for command line / shell and does not cover how to do this in IDE (for example VS Code, PyCharm).
 
----
-# 1. Download or clone the repository
-You can clone the repository using git or download the compressed repository as ZIP.
-
-**Either:**
-1) Clone the repository
-```
-git clone https://github.com/EuropeanForestInstitute/aiphoria.git aiphoria
-```
-
-or download the repository by going to [aiphoria GitHub repository](https://github.com/EuropeanForestInstitute/aiphoria) clicking the green "Code" button and selecting "Download as ZIP"
-
-
-After that change current working directory to aiphoria by running
-```
-cd aiphoria
-```
 
 ---
-# 2. Create Python virtual environment
+# 1. Create Python virtual environment
+This step can be skipped if you have already set up virtual environment or want to install aiphoria system-wide.
+
 Create Python virtual environment for storing libraries locally inside aiphoria directory.
 It's also possible to install required libraries system-wide but using virtual environments
 has multiple benefits:
--  Easy to create multiple "setups" for different Python versions
+- Easy to create multiple "setups" for different Python versions
 - No need to install Python libraries system-wide
 - Easier to replicate and track down issues with different library versions
 
@@ -52,31 +37,41 @@ source venv/bin/activate
 ```
 
 ---
-# 3. Install all the dependencies
+# 3. Install aiphoria package
+aiphoria package can be installed using the IDE package control features or manually from command line. These steps assume that the Python has already been installed and environment variables are properly set.<br>
+
+## 3.1. Install aiphoria from PyPi
 ```
-pip install -r docs/requirements.txt
+pip install aiphoria
+```
+
+
+## 3.2. Install aiphoria from GitHub
+```
+pip install git+https://github.com/EuropeanForestInstitute/aiphoria.git
 ```
 
 ---
-## 3.1. (Optional) Convert Jupyter Notebook file to Python file
-Example scenario is provided as Jupyter Notebook file and needs to be converted to Python file.<br>
-If you use IDE that supports Notebook files then this step is not needed.
-```
-jupyter nbconvert --to script example.ipynb
+# 4. Run the showcase
+This will run example scenario and generate output to directory "aiphoria_example" to users home directory.<br>
+The output location can be defined by parameter **path_to_output_dir**.
+
+Create a new text file and copy contents from below. Save the file as you like e.g. aiphoria_example.py.
+
+```python
+from aiphoria.example import run_example
+
+run_example(remove_existing_output_dir=True)
 ```
 
----
-# 4. Run the example scenario
-This will run example scenario and generate output to "output" directory.
+Run the file from terminal/command prompt:
 ```
-python example.py data/example_data.xlsx
+python aiphoria_example.py
 ```
-
-> NOTE: You can also run the example.ipynb in IDE (PyCharm, VS Code, etc.) that supports Jupyter Notebooks.
 
 ---
 # 5. Check the results
-All output is generated to directory named "output". Each subdirectory in "output" is results for alternative scenario defined in data file (refer aiphoria documentation about scenarios).<br>
+By default all output is generated to directory named "aiphoria_example" in users home directory. Each subdirectory in "output" is results for alternative scenario defined in data file (refer aiphoria documentation about scenarios).<br>
 Output-directory will always contain at least directory "Baseline" that contains results for the baseline scenario results (if there is no other alternatives scenarios defined).<br><br>
 If alternative scenarios are defined in data file (check sheet "Scenarios" in example data file):<br>
 - Results for each alternative scenarios are created as subdirectories to "output" and have the same name as the alternative scenario 

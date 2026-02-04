@@ -270,7 +270,7 @@ Flow modifications are localized to one process and has some requirements:
   - Sibling outflow is a flow that is also outflow from source process but can target other processes
 
 ## How to use
-Depending on the target fow type (absolute or relative), flow value can can be changed by either
+Depending on the target flow type (absolute or relative), flow value can can be changed by either
 - a) absolute value e.g. +10 units
 - b) relative value e.g. +50% units
 
@@ -279,7 +279,7 @@ Flow value can be changed as follows:
   - Change in delta: absolute value change (e.g. -5 units) or relative change (e.g. 50% units)
   - Target value: reach value during year range using function type for intermediate values
 - Relative flows:
-  - Change in delta: change the relative value by delta value e.g
+  - Change in delta: change the flow share by delta value
   - Target value: reach value during year range using function type for intermediate values
   
 Here is breakdown of columns in Scenarios-sheet:
