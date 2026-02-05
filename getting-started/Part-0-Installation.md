@@ -86,7 +86,7 @@ python aiphoria_example.py
 ---
 # 5. Check the results
 Example output is created to directory named **aiphoria_example** inside users home directory by default.<br>
-Sub-directories are created for every alternative scenario defined in settings file (check [[Part Defining data for for scenario]] for more information)
+Sub-directories are created for every alternative scenario defined in settings file (check [[Part 3 Defining data for for scenario]] for more information)
 
 In the next part we go through the example scenario step-by-step and explain what happens in each step.<br> 
 <br>
