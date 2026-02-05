@@ -6,9 +6,9 @@ Welcome to the aiphoria wiki!
 * [[Part 2 Example scenario settings]]
 * [[Part 3 Defining data for scenario]]
 
-# Empty scenario template
-Click hero to download zipped [empty scenario template](assets/scenario_template.zip) that can be used as settings file.<br>
-Zip-file contains one Excel file.
+# Downloadable data files
+* [Example scenario](assets/example_scenario.zip)
+* [Empty scenario template](assets/empty_scenario_template.zip) (can be used as new settings file base) 
 
 # Funding
 aiphoria developers receive funding from the following European Union’s Horizon Europe Research and Innovation Programmes:
