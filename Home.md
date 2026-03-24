@@ -8,7 +8,7 @@ Welcome to the aiphoria wiki!
 
 # Downloadable data files
 * [Example scenario](assets/example_scenario.zip)
-* [Empty scenario template](assets/empty_scenario_template.zip) (can be used as new settings file base) 
+* [Empty scenario template](assets/empty_scenario.zip) (can be used as new settings file base) 
 
 # Funding
 aiphoria developers receive funding from the following European Union’s Horizon Europe Research and Innovation Programmes:
