@@ -5,7 +5,7 @@ Welcome to the aiphoria wiki!
 * [[Part 1 Usage]]
 * [[Part 2 Settings]]
 * [[Part 3 Data]]
-* [[Part 3 Visualization]]
+* [[Part 4 Visualization]]
 
 # Downloadable data files
 * [Example scenario](assets/example_scenario.zip)
