@@ -55,16 +55,77 @@ Clicking this resets the view back to default
 
 This graph includes data for all the scenarios and allows easy comparison of flow differences.<br>
 
-# Menu: Settings
+## Controls
+| Action              | Key or button                                       | 
+|---------------------|-----------------------------------------------------|
+| Go to next year     | Right arrow key or clicking arrow on timeline right | 
+| Go to previous year | Left arrow key or clicking arrow on timeline        | 
+| Go to first year    | Home key                                            | 
+| Go to last year     | End key                                             | 
+
+
+## Menu: Settings
 [[viz_sankey_menu_settings.png]]
 
-# Menu: Tools
+In this menu you can:
+- Toggle virtual processes on/off
+- Toggle showing process IDs / process labels
+- Change the font size in the graph
+- Edit manually process positions
+- Apply new process positions to all years
+- Copy all process positions to clipboard
+> NOTE: Click first the button "Copy all positions to clipboard" and then paste the contents to sheet "Process positions"
+> if you want to preserve the process positions in settings file.
+
+## Menu: Tools
 [[viz_sankey_menu_tools.png]]
 
-# Menu: Data
-[[viz_sankey_menu_data.png]]
+In this menu you can:
+- Toggle between freeform and perpendicular process movement mode
+- Toggle showing scenario comparison in tooltip
 
-# Menu: Scenario
+Setting "Show scenario comparison in tooltip?" to Yes you see detailed comparison of processes and flows when hovering
+over the processes or flows in the graph like this:
+[[viz_sankey_tooltip_comparison.png]]
+> NOTE: Currently only the baseline value difference is shown
+
+## Menu: Data
+[[viz_sankey_menu_data.png]]
+In this menu you can:
+- Browse Processes with detailed info 
+- Browse Flows with detailed info
+- Browse Stocks with detailed info
+
+You can change the shown data by clicking the Processes, Flows, or Stocks -menu inside Data-window.<br>
+
+### Sub-menu: Processes
+You can right click the items in the listing to open context menu:
+- If process does not have stock, you'll see only "Show detailed process data" -option
+- If process does have stock, you'll see both two options:
+  - Show detailed process data
+  - Show detailed stock data
+
+By clicking option in context menu opens new window that contains more detailed process information:<br>
+[[viz_sankey_process_details.png]]
+
+In this window you see the process inflows and outflows, including all the indicators.<br>
+You can also toggle on/off baseline or indicators on the right side of the graph to make graph cleaner.<br> 
+
+### Sub-menu: Flows
+
+
+
+## Menu: Scenario
 [[viz_sankey_menu_scenario.png]]
+
+In this menu you can:
+- Switch between different scenarios
+- See scenario metadata (original filename and timestamp)
+
+You can change the current scenario from the dropdown under **Selected scenario**.<br>
+> NOTE: Generating this metadata can be turned on or off by using the setting **include_metadata** to TRUE
+
+
+
 
 Previous part: [[Part 3 Data]]<br>
