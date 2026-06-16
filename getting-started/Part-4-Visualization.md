@@ -48,7 +48,6 @@ NOTE: Changing the year causes the nodes to disappear and can be shown again by 
 
 # Reset view
 Clicking this resets the view back to default
-
 ---
 
 ## Sankey graph
@@ -56,5 +55,16 @@ Clicking this resets the view back to default
 
 This graph includes data for all the scenarios and allows easy comparison of flow differences.<br>
 
+# Menu: Settings
+[[viz_sankey_menu_settings.png]]
+
+# Menu: Tools
+[[viz_sankey_menu_tools.png]]
+
+# Menu: Data
+[[viz_sankey_menu_data.png]]
+
+# Menu: Scenario
+[[viz_sankey_menu_scenario.png]]
 
 Previous part: [[Part 3 Data]]<br>
