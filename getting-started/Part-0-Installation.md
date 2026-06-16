@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 - Python 3.9+
 
 All the following steps assumes that the Python is already installed and path / environment variables are properly set.
@@ -63,32 +63,6 @@ aiphoria can also be installed from GitHub using the pip.
 pip install git+https://github.com/EuropeanForestInstitute/aiphoria.git
 ```
 
----
-# 4. Run the showcase
-This will run example scenario and generate output to directory "aiphoria_example" to users home directory.<br>
-The output location can be defined by providing path as parameter **path_to_output_dir**.
-
-1. Create a new text file inside your **project directory**
-2. Open the text file using the text editor / IDE of your choice
-3. Copy contents from the box below and save the file with name you like e.g. **aiphoria_example.py**.
-
-```python
-from aiphoria.example import run_example
-
-run_example(remove_existing_output_dir=True)
-```
-
-4. Run your newly created script by using the following command:
-```
-python aiphoria_example.py
-```
-
----
-# 5. Check the results
-Example output is created to directory named **aiphoria_example** inside users home directory by default.<br>
-Sub-directories are created for every alternative scenario defined in settings file (check [[Part 3 Defining data for scenario]] for more information)
-
-In the next part we go through the example scenario step-by-step and explain what happens in each step.<br> 
+In the next part we show how to use aiphoria.<br>
 <br>
-Next part: [[Part 1 Example scenario explained]]
-
+Next part: [[Part 1 Usage]]

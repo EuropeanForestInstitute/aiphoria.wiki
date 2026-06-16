@@ -2,9 +2,10 @@ Welcome to the aiphoria wiki!
 
 # Documentation
 * [[Part 0 Installation]]
-* [[Part 1 Example scenario explained]]
-* [[Part 2 Example scenario settings]]
-* [[Part 3 Defining data for scenario]]
+* [[Part 1 Usage]]
+* [[Part 2 Settings]]
+* [[Part 3 Data]]
+* [[Part 3 Visualization]]
 
 # Downloadable data files
 * [Example scenario](assets/example_scenario.zip)

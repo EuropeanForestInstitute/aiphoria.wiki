@@ -10,6 +10,7 @@ Example scenario file contains multiple sheets:
 | Settings                   | Contains scenario settings                          |
 | Processes                  | Contains data for processes                         |
 | Flows                      | Contains data for flows                             |
+| Stock lifetime overrides   | Contains data for stock lifetime overrides          |
 | Process positions          | Contains process positions for Sankey graph         |
 | Scenarios                  | Contains alternative scenario definitions           |
 | Colors                     | Contains color data for transformation stages       |
@@ -20,13 +21,58 @@ Example scenario file contains multiple sheets:
 
 These sheet names can be changed using parameters:
 
-| Sheet name        | Parameter name               |
-|-------------------|------------------------------|
-| Processes         | sheet_name_processes         |
-| Flows             | sheet_name_flows             |
-| Process positions | sheet_name_process_positions |
-| Scenarios         | sheet_name_scenarios         |
-| Colors            | sheet_name_colors            |
+| Sheet name               | Parameter name                      |
+|--------------------------|-------------------------------------|
+| Processes                | sheet_name_processes                |
+| Flows                    | sheet_name_flows                    |
+| Process positions        | sheet_name_process_positions        |
+| Stock lifetime overrides | sheet_name_stock_lifetime_overrides |
+| Scenarios                | sheet_name_scenarios                |
+| Colors                   | sheet_name_colors                   |
+
+
+# Settings-sheet
+
+| Parameter name                          | Is required? | Description                                                                                                                                                                                |
+|-----------------------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| sheet_name_processes                    | Yes          | Sheet name that contains data for Processes, e.g. (Processes)                                                                                                                              |
+| ignore_columns_processes                | Yes          | Ignore Excel columns defined in the list when reading data from Processes sheet. Each column name must be separated by comma (',')                                                         |
+| skip_num_rows_processes                 | Yes          | Number of rows to skip when reading data for Processes (e.g. 2). NOTE: Header row must be the first row to read!                                                                           |
+| sheet_name_flows                        | Yes          | Sheet name that contains data for Flows, (e.g. Flows)                                                                                                                                      |
+| ignore_columns_flows                    | Yes          | Ignore Excel columns defined in the list when reading data from Flows sheet. Each column name must be separated by comma (',')                                                             |
+| skip_num_rows_flows                     | Yes          | Number of rows to skip when reading data for Processes (e.g. 2). NOTE: Header row must be the first row to read!                                                                           |
+| start_year                              | Yes          | Starting year of the model                                                                                                                                                                 |
+| end_year                                | Yes          | Ending year of the model, included in in time range                                                                                                                                        |
+| detect_year_range                       | Yes          | Detect the year range automatically from file                                                                                                                                              |
+| use_virtual_flows                       | Yes          | Use virtual flows. If enabled, creates missing flows for Processes that have imbalance of input and output flows i.e. unreported flows                                                     |
+| virtual_flows_epsilon                   | Yes          | If using virtual flows, create virtual flow to process if process total inputs and outputs difference is greater than this value                                                           |
+| baseline_value_name                     | Yes          | Baseline value name. Name of the value type that is used as baseline e.g. "Solid wood equivalent"                                                                                          |
+| baseline_unit_name                      | Yes          | Baseline unit name. This is used with relative flows when exporting flow data to CSVs.                                                                                                     |
+| conversion_factor_c_to_co2              | No           | Conversion factor from C to CO2                                                                                                                                                            |
+| fill_missing_absolute_flows             | No           | Fill in missing timestep with the last timestep provided by the user. Default value is True                                                                                                |
+| fill_missing_relative_flows             | No           | Fill in missing timestep with the last timestep provided by the user. Default value is True                                                                                                |
+| fill_method                             | No           | Fill method if either fill_missing_absolute_flows or fill_missing_relative_flows is enabled                                                                                                |
+| use_scenarios                           | No           | Run alternative scenarios defined on the scenarios sheet. Defaults to True if not defined in settings file.                                                                                |
+| scenario_type                           | No           | Scenario type (Constrained / Unconstrained)                                                                                                                                                |
+| sheet_name_scenarios                    | No           | Sheet name that contains scenarios (flow variations)                                                                                                                                       |
+| ignore_columns_scenarios                | No           | Ignore Excel columns defined in the list when reading data from Scenarios. Each column name must be separated by comma (',')                                                               |
+| create_network_graphs                   | No           | Create network graphs to visualize process connections for each scenario                                                                                                                   |
+| create_sankey_charts                    | No           | Create Sankey charts for each scenario                                                                                                                                                     |
+| visualize_inflows_to_processes          | No           | Create inflow visualization and export data for process IDs defined in here. Each process ID must be separated by comma (',')                                                              |
+| sheet_name_colors                       | No           | Sheet name that contains data for transformation stage colors (e.g. Colors)                                                                                                                |
+| ignore_columns_colors                   | No           | Ignore Excel columns defined in the list when reading data from Colors sheet. Each column name must be separated by comma (',')                                                            |
+| prioritize_locations                    | No           | Priotize flows based on their location (e.g., Export). This functionality prioritizes / reduces exports from entering the stock so they occur on the same timestep.                        |
+| prioritize_transformation_stage         | No           | Priotize flows based on their transformation stage (e.g., Second). This functionality prioritizes / reduces the specific flows from entering the stock so they occur on the same timestep. |
+| sheet_name_process_positions            | No           | Sheet name that contains data for process positions in normalized format (position data in range [0,1])                                                                                    |
+| output_path                             | No           | Output directory where results are stored. NOTE: This is relative to the directory the you are running the script.                                                                         |
+| include_metadata                        | No           | Include scenario file metadata to Sankey visualization (e.g. filename and file creation timestamp). Defaults to False.                                                                     |
+| use_stock_lifetime_overrides            | No           | Use stock lifetime overrides (change stock lifetimes during evaluation)                                                                                                                    |
+| sheet_name_stock_lifetime_overrides     | No           | Sheet name that contains stock lifetime overrides.                                                                                                                                         |
+| ignore_columns_stock_lifetime_overrides | No           | Ignore Excel columns defined in the list when reading data from Stock lifetime overrides sheet. Each column name must be separated by comma (',')                                          |
+| skip_num_rows_stock_lifetime_overrides  | No           | Number of rows to skip when reading data for Stock lifetime overrides (e.g. 2). NOTE: Header row must be the first row to read!                                                            |
+
+Example scenario file has the same descriptions as seen here: that file can be used as template when creating new scenarios.<br>
+> NOTE: If parameter is not required then it can be left out: in that case internal default value is used.<br>
 
 ---
 # Processes-sheet
@@ -238,6 +284,58 @@ Relative flows represent unknown values and shares (as fraction of available out
 > [[example_rel_flows.png]]
 
 ---
+# Stock lifetime overrides - sheet
+[[sheet_stock_lifetime_overrides.png]]
+
+In this sheet you introduce change to stock lifetime during the evaluation. This is useful when stock lifetime changes
+during long simulation (e.g. when advancements in technology increases in-use products lifetime).
+
+Here is breakdown of columns in Stock lifetime overrides -sheet:
+- Column A - Ignored (see Settings-sheet and parameter **ignore_columns_stock_lifetime_overrides**)
+  - Comment field, can contain arbitrary text 
+<br><br>
+- Column B - Process ID
+  - Name of the target process that contains stock
+  - NOTE: Must match with the name for process ID defined in Process-sheet
+<br><br>
+- Column C - Lifetime
+  - New stock lifetime (as whole number, number is rounded down and fractional part is ignored)
+  - NOTE: Expects integer
+<br><br>
+- Column D - Start year (included)
+  - Start year when new lifetime is introduced. This year is included in the time range.
+<br><br>
+- Column E - End year (included)
+  - End year when new lifetime is introduced. This year is included in the time range.
+<br><br>
+- Column F - stddev
+  - Stock distribution parameter for stddev (standard deviation)
+  - NOTE: Used only in the following stock distribution types:
+    - Normal
+    - LogNormal
+    - FoldedNormal
+<br><br>
+- Column G - shape
+  - Stock distribution parameter for shape
+  - NOTE: Used only in the following stock distribution types:
+    - Weibull
+<br><br>
+- Column G - scale
+  - Stock distribution parameter for scale
+  - NOTE: Used only in the following stock distribution types:
+    - Weibull
+<br><br>
+- Column G - conditition
+  - Stock distribution parameter for condition
+  - NOTE: Used only in the following stock distribution types:
+    - LandfillDecayWood
+    - LandfillDecayPaper
+<br><br>
+- Column H - Comment
+  - Comment field, can contain arbitrary text 
+
+
+---
 # Process positions - sheet
 [[sheet_process_positions.png]]
 
@@ -355,5 +453,5 @@ Value for flow between Sawmilling:FI and Residues:FI will be changed by -50% dur
 Function type **Linear** means that the flow value will be interpolated between the values in 2025 and 2030. Because
 this rule is targeting absolute flow then that flow value will change from 10 Mm3 SWE to 5 Mm3 SWE in that time.
 
-Previous part: [[Part 2 Example scenario settings]]
+Previous part: [[Part 1 Example scenario settings]]
 
