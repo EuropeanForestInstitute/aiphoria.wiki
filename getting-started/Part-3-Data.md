@@ -1,16 +1,25 @@
 In this section we show how to define the data for user-defined scenarios.<br>
 
 When getting to know how the data is defined it's easier to modify the existing scenario and then introduce changes.<br>
-The example scenario can be downloaded [here](/assets/example_scenario.zip)<br>
+The example scenario can be downloaded [here](https://github.com/EuropeanForestInstitute/aiphoria/wiki/assets/example_scenario.zip).<br>
+> NOTE: Clear benefit of using the example scenario as a base template is that the example scenario contains the Excel data validation 
+already included so rudimentary error-checking is already done in Excel-side before trying to run the scenario
 
-# Filling Processes
-- To be updated in next commit 
+# Filling data for Processes
+- It's advised to NOT use spaces in process names because that might cause issues when trying to run the scenario
+- aiphoria internally generates Process ID from name and transformation stage
 
-# Filling Flows
-- To be updated in next commit 
+# Filling data for Flows
+Refer to example scenario how the data is defined 
+- To be updated in next wiki update
 
-# Filling scenarios
-- To be updated in next commit
+# Filling data for Stock lifetime overrides
+Refer to example scenario how the data is defined 
+- To be updated in next wiki update
+
+# Filling data for scenarios
+Refer to example scenario how the data is defined 
+- To be updated in next wiki update
 
 Previous part: [[Part 2 Settings]]<br>
 Next part: [[Part 4 Visualization]]<br>
