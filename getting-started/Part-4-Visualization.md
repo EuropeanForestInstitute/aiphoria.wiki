@@ -85,8 +85,8 @@ In this menu you can:
 - Toggle showing scenario comparison in tooltip
 
 Setting "Show scenario comparison in tooltip?" to Yes you see detailed comparison of processes and flows when hovering
-over the processes or flows in the graph like this:
-[[viz_sankey_tooltip_comparison.png]]
+over the processes or flows in the graph like this:<br>
+[[viz_sankey_tooltip_comparison.png]]<br>
 > NOTE: Currently only the baseline value difference is shown
 
 ## Menu: Data
@@ -99,7 +99,7 @@ In this menu you can:
 You can change the shown data by clicking the Processes, Flows, or Stocks -menu inside Data-window.<br>
 
 ### Sub-menu: Processes
-You can right click the items in the listing to open context menu:
+You can right-click in the items in the listing to open context menu:
 - If process does not have stock, you'll see only "Show detailed process data" -option
 - If process does have stock, you'll see both two options:
   - Show detailed process data
@@ -109,11 +109,22 @@ By clicking option in context menu opens new window that contains more detailed 
 [[viz_sankey_process_details.png]]
 
 In this window you see the process inflows and outflows, including all the indicators.<br>
-You can also toggle on/off baseline or indicators on the right side of the graph to make graph cleaner.<br> 
+You can also toggle on/off baseline or indicators on the right side of the graph to make graph cleaner.<br>
+If the process has stock you'll see similar graph including stock inflows, stock outflow, and stock totals.
+> NOTE: You can also right-click the process in Sankey graph to open up the context menu
 
 ### Sub-menu: Flows
+You can right-click in the items in the listing to open context menu and select "Show detailed flow data" to open window
+that shows more detailed information about the flow.<br>
+[[viz_sankey_flow_details.png]]<br>
+> NOTE: You can also right-click the flow in Sankey graph to open up the context menu
 
+### Sub-menu: Stocks
+You can right-click in the items in the listing to open context menu and select "Show detailed flow data" to open window
+that shows more detailed information about the stock.<br>
 
+[[viz_sankey_stock_details.png]]<br>
+> NOTE: You can also right-click the process in Sankey graph to open up the context menu
 
 ## Menu: Scenario
 [[viz_sankey_menu_scenario.png]]
@@ -124,8 +135,6 @@ In this menu you can:
 
 You can change the current scenario from the dropdown under **Selected scenario**.<br>
 > NOTE: Generating this metadata can be turned on or off by using the setting **include_metadata** to TRUE
-
-
 
 
 Previous part: [[Part 3 Data]]<br>
