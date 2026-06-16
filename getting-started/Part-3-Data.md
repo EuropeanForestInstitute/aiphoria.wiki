@@ -12,5 +12,5 @@ The example scenario can be downloaded [here](/assets/example_scenario.zip)<br>
 # Filling scenarios
 - To be updated in next commit
 
-Previous part: [[Part 2 Usage]]<br>
+Previous part: [[Part 2 Settings]]<br>
 Next part: [[Part 4 Visualization]]<br>
