@@ -67,4 +67,3 @@ created for every alternative scenario defined in settings file
 In the next part we go through the scenario settings<br>
 <br>
 Next part: [[Part 2 Settings]]<br>
-
