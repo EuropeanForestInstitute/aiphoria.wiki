@@ -9,7 +9,7 @@ You can toggle generating these graphs with the following settings
 - create_sankey_charts
 
 # Network graph
-[[viz_network_graph]]
+[[viz_network_graph.png]]
 
 This graph is generated separately for each scenario and results are stored in the sub-directory inside
 output directory.<br>
