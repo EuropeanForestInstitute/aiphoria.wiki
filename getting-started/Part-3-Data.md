@@ -1,4 +1,4 @@
-In this section we show how to define the data for user-defined scenarios.<br>
+In this section we show tips for how to define the data for user-defined scenarios.<br>
 
 When getting to know how the data is defined it's easier to modify the existing scenario and then introduce changes.<br>
 The example scenario can be downloaded [here](https://github.com/EuropeanForestInstitute/aiphoria/wiki/assets/example_scenario.zip).<br>
@@ -11,15 +11,14 @@ already included so rudimentary error-checking is already done in Excel-side bef
 
 # Filling data for Flows
 Refer to example scenario how the data is defined 
-- To be updated in next wiki update
+- It's advised to NOT use spaces in flow names because that might cause issues when trying to run the scenario
+- aiphoria internally generates Flow ID from source process ID and target process ID separated by space
 
 # Filling data for Stock lifetime overrides
 Refer to example scenario how the data is defined 
-- To be updated in next wiki update
 
-# Filling data for scenarios
+# Filling data for Scenarios
 Refer to example scenario how the data is defined 
-- To be updated in next wiki update
 
 Previous part: [[Part 2 Settings]]<br>
 Next part: [[Part 4 Visualization]]<br>
