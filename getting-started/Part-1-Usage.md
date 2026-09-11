@@ -62,7 +62,6 @@ python3 run.py
 5. Check the results
 Output is created to directory that you defined as second parameter for run_scenarios-function. Sub-directories are
 created for every alternative scenario defined in settings file
-(check [[Part 3 Data]] for more information)
 
 In the next part we go through the scenario settings<br>
 <br>

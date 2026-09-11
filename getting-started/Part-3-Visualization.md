@@ -137,4 +137,4 @@ You can change the current scenario from the dropdown under **Selected scenario*
 > NOTE: Generating this metadata can be turned on or off by using the setting **include_metadata** to TRUE
 
 
-Previous part: [[Part 3 Data]]<br>
+Previous part: [[Part 2 Settings]]<br>

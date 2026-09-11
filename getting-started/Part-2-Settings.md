@@ -3,6 +3,26 @@ aiphoria uses Excel files for storing scenario data. Main benefits for using Exc
 - Allows storing all required data within one file = one sheet for one type of data
 - Allows to do data validation in settings file = makes scenario configuration for user easier
 
+When getting to know how the data is defined it's easier to modify the existing scenario and then introduce changes.<br>
+The example scenario can be downloaded [here](https://github.com/EuropeanForestInstitute/aiphoria/wiki/assets/example_scenario.zip).<br>
+> NOTE: Clear benefit of using the example scenario as a base template is that the example scenario contains the Excel data validation 
+already included so rudimentary error-checking is already done in Excel-side before trying to run the scenario
+
+# Filling data for Processes
+- It's advised to NOT use spaces in process names because that might cause issues when trying to run the scenario
+- aiphoria internally generates Process ID from name and transformation stage
+
+# Filling data for Flows
+Refer to example scenario how the data is defined 
+- It's advised to NOT use spaces in flow names because that might cause issues when trying to run the scenario
+- aiphoria internally generates Flow ID from source process ID and target process ID separated by space
+
+# Filling data for Stock lifetime overrides
+Refer to example scenario how the data is defined 
+
+# Filling data for Scenarios
+Refer to example scenario how the data is defined 
+
 Example scenario file contains multiple sheets:
 
 | Sheet name                 | Description                                         |
@@ -454,5 +474,5 @@ Function type **Linear** means that the flow value will be interpolated between 
 this rule is targeting absolute flow then that flow value will change from 10 Mm3 SWE to 5 Mm3 SWE in that time.
 
 Previous part: [[Part 1 Usage]]<br>
-Next part: [[Part 3 Data]]<br>
+Next part: [[Part 3 Visualization]]<br>
 
