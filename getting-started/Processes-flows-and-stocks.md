@@ -103,5 +103,7 @@ Normally, everything that enters a stock process is added to the stock. With `pr
 `prioritize_transformation_stages` in the [[Settings sheet]], flows with a given location (for example `Export`) or
 stage leave the process in the same year instead of entering the stock.
 
+NOTE: this functionality supports case that a flow e.g., trade flow instead of entering a stock process on a specific timestep/year, it skips it. That is useful in case when trade flows need to be represented but should not be considered as part of the stock. 
+
 ---
 Next: [[Indicators]]
