@@ -9,7 +9,7 @@
 > Fastest way to upgrade old scenario file is to follow these steps:
 > 1) Add parameter **version** to Settings-sheet with value **2**
 > 2) Change values for parameter **ignore_columns_processes** to **A,G,J,K,L,M,N** in Settings-sheet
-> 3) Change values for parameter **ignore_columns_flows** to **A,M,N** in Settings-sheet
+> 3) Change values for parameter **ignore_columns_flows** to **A,B,C,D,E,F,G,M,N** in Settings-sheet
 > 
 > Here is a list of columns that are required for Processes-sheet (order of columns is important!):
 > - Process
@@ -25,12 +25,6 @@
 > - Label shown in graph
 > 
 > Here is a list of columns that are required for Flows-sheet (order of columns is important!):
-> - Source proces
-> - Transformation stage
-> - Source process location
-> - Target proces
-> - Transformation stage
-> - Target process location
 > - Source ID
 > - Target ID
 > - Value
@@ -221,60 +215,33 @@ aiphoria can automatically fill flows for missing years if flow data exists only
 
 Here is breakdown of columns in Flows-sheet:
 - Column A - Ignored (see Settings-sheet and parameter **ignore_columns_flows**)
-  - Comment field, can contain arbitrary text 
+  - Comment field, can contain arbitrary text
 <br><br>
-- Column B - Source process name
-  - Name of the source process
-  - NOTE: Must match with the name for process ID defined in Process-sheet
-<br><br>
-- Column C - Transformation stage (for source process)
-  - Source process transformation stage
-  - NOTE: Must match with the transformation stage defined for process in Processes-sheet
-  - NOTE: Excel XLOOKUP-function is used to get data from Processes-sheet using value in Source ID-column  
-<br><br>
-- Column D - Source process location
-  - Source process location
-  - NOTE: Must match with the location for process ID defined in Processes-sheet 
-<br><br>
-- Column E - Target process name
-  - Name of the target process
-  - NOTE: Must match with the name for process ID defined in Process-sheet
-<br><br>
-- Column F - Transformation stage (for target process)
-  - Target process transformation stage
-    - Name of the target process transformation stage
-    - NOTE: Must match with the transformation stage defined for process in Processes-sheet
-    - NOTE: Excel XLOOKUP-function is used to get data from Processes-sheet using value in Source ID-column  
-<br><br>
-- Column G - Target process location
-  - Target process location
-  - NOTE: Must match with the location for process ID defined in Processes-sheet 
-<br><br>
-- Column H - Source ID
+- Column B - Source Process ID
   - Flow source process ID - process ID where flow is coming from
     - Process ID must match with the process ID defined in Processes-sheet
   - NOTE: Example scenario uses cell formula for creating process ID 
 <br><br>
-- Column I - Target ID
+- Column C - Target Process ID
   - Flow target process ID - process ID where flow is going to 
     - Process ID must match with the process ID defined in Processes-sheet
   - NOTE: Example scenario uses cell formula for creating process ID 
 <br><br>
-- Column J - Value
+- Column D - Value
   - Flow value, represents baseline value (e.g. solid wood equivalent)
   - Value must be always positive number
     - Absolute values must be >= 0
     - Relative values must be in range [0, 100]
 <br><br>
-- Column K - Unit
+- Column E - Unit
   - Flow value unit name
   - Relative flow is defined by using '%', otherwise flow is absolute
   - NOTE: No automatic conversion between units are done, values in rows are used as text only
 <br><br>
-- Column L - Year
+- Column F - Year
   - Year when flow happens
 <br><br>
-- Column M - Indicator name (here named as **Carbon (Mt)**)
+- Column G - Indicator name (here named as **Carbon (Mt)**)
   - Indicator name is defined by column title:
     - Indicator name is the part before parenthesis e.g. **Carbon**
     - Indicator unit is defined inside parenthesis e.g. **Mt**
@@ -285,7 +252,7 @@ Here is breakdown of columns in Flows-sheet:
     - Indicator name
     - Indicator comment
 <br><br>
-- Column N - Indicator name (here names as "Comment")
+- Column H - Indicator name (here names as "Comment")
   - Defines indicator comment
   - Comment field, can contain arbitrary text
 <br><br>
