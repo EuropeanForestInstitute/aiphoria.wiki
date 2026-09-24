@@ -16,8 +16,8 @@ For example:
 | Scenario | Source process ID | Target process ID | Change in value (delta) | Change type | ... |
 |---|---|---|---:|---|---|
 | Scenario 1 | P1 | P2 | 50 | % | ... |
-| Scenario 1 | P1 | P3 | −20 | % | ... |
-| Scenario 2 | P0 | P1 | 25 | % | ... |
+| Scenario 1 | P1 | P3 | 30 | % | ... |
+| Scenario 2 | P0 | P1 | 20 | % | ... |
 
 This creates three scenarios in total: **Baseline**, **Scenario 1** (two changes), and **Scenario 2** (one change).
 
