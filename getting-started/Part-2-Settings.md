@@ -3,6 +3,47 @@ aiphoria uses Excel files for storing scenario data. Main benefits for using Exc
 - Allows storing all required data within one file = one sheet for one type of data
 - Allows to do data validation in settings file = makes scenario configuration for user easier
 
+> NOTE: Scenario file format has changed slightly in aiphoria v1.1.0.
+> Old scenarios now contain columns that should be skipped when aiphoria reads the scenario file.
+> All other columns than those mentioned below must be marked as ignored. You can also check the updated scenario file [here](assets/example_scenario.zip)
+> 
+> Fastest way to upgrade old scenario file is to follow these steps:
+> 1) Add parameter **version** to Settings-sheet with value **2**
+> 2) Change values for parameter **ignore_columns_processes** to **A,G,J,K,L,M,N**
+> 3) Change values for parameter **ignore_columns_flows** to **A,M,N**
+> 
+> Here is a list of columns that are required for Processes-sheet (order of columns is important!):
+> - Process
+> - Process location
+> - Process ID
+> - Transformation stage
+> - Lifetime
+> - Distribution type
+> - Distribution parameters
+> - Comment
+> - Normalized X
+> - Normalized Y
+> - Label shown in graph
+> 
+> Here is a list of columns that are required for Flows-sheet (order of columns is important!):
+> - Source proces
+> - Transformation stage
+> - Source process location
+> - Target proces
+> - Transformation stage
+> - Target process location
+> - Source ID
+> - Target ID
+> - Value
+> - Unit
+> - Year
+> - (Optional, must came in pairs (part 1/2)) First Indicator conversion factor (column name is the Indicator name) 
+> - (Optional, must came in pairs (part 2/2)) First Indicator comment
+> - (Optional, must came in pairs (part 1/2)) Second Indicator conversion factor (column name is the Indicator name) 
+> - (Optional, must came in pairs (part 2/2)) Second Indicator comment
+> - (Optional, must came in pairs (part 1/2)) ... 
+> - (Optional, must came in pairs (part 2/2)) ...
+
 When getting to know how the data is defined it's easier to modify the existing scenario and then introduce changes.<br>
 The example scenario can be downloaded [here](https://github.com/EuropeanForestInstitute/aiphoria/wiki/assets/example_scenario.zip).<br>
 > NOTE: Clear benefit of using the example scenario as a base template is that the example scenario contains the Excel data validation 

@@ -1,5 +1,8 @@
 Welcome to the aiphoria wiki!
 
+> NOTE: Scenario file format has changed slightly from version >= 1.1.0 and old scenarios 
+> can be used by marking some columns as ignored. See more details [here]([Part 2 Settings]).
+
 # Documentation
 * [[Part 0 Installation]]
 * [[Part 1 Usage]]
