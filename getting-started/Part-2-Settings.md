@@ -49,7 +49,7 @@ already included so rudimentary error-checking is already done in Excel-side bef
 
 # Filling data for Processes
 - It's advised to NOT use spaces in process names because that might cause issues when trying to run the scenario
-- aiphoria internally generates Process ID from name and transformation stage
+- aiphoria internally generates Process ID from name and location
 
 # Filling data for Flows
 Refer to example scenario how the data is defined 
@@ -461,6 +461,19 @@ In the example scenario there is one alternative scenario ("Reduce sawmilling re
 Value for flow between Sawmilling:FI and Residues:FI will be changed by -50% during the years 2025 - 2030 in linear fashion.<br>
 Function type **Linear** means that the flow value will be interpolated between the values in 2025 and 2030. Because
 this rule is targeting absolute flow then that flow value will change from 10 Mm3 SWE to 5 Mm3 SWE in that time.
+
+## Scenario types
+You can change how the alternative scenarios are processed by selecting between unconstrained or constrained mode 
+using the parameter **scenario_type** in Settings-sheet.
+
+The unconstrained mode:
+* Suits to explorative cases 
+* If processes do not get enough inflows / outflows, virtual flows are introduced to the system to fill the gap
+* Processing continues and visualizations are generate
+
+In constrained mode:
+* If the processes do not get enough inflows / outflows, aiphoria reports the largest possible deficit
+* Processing stops and no visualizations are generated
 
 Previous part: [[Part 1 Usage]]<br>
 Next part: [[Part 3 Visualization]]<br>
