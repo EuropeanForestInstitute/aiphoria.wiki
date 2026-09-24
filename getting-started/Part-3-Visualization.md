@@ -50,7 +50,7 @@ NOTE: Changing the year causes the nodes to disappear and can be shown again by 
 Clicking this resets the view back to default
 ---
 
-## Sankey graph
+# Sankey graph
 [[viz_sankey_graph.png]]
 
 This graph includes data for all the scenarios and allows easy comparison of flow differences.<br>

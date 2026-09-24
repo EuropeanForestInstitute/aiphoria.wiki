@@ -257,10 +257,14 @@ Here is breakdown of columns in Flows-sheet:
   - Comment field, can contain arbitrary text
 <br><br>
 > NOTE: You can define multiple new indicators by adding two more columns for each new indicator needed:
-> - First one defines the indicator conversion factor and indicator name with unit and
-> - Second one is comment field
+> - First column defines the indicator in header with unit in parenthesis (e.g. Carbon (Mt)) and rows in that columns are conversion factors 
+> - Second column is comment field
 > 
 > Error message is raised if indicator does not have the two required columns
+
+> NOTE:
+> DO NOT add any extra metadata columns after indicator columns in Flows-sheet. Indicators should always be the last 
+> columns in that sheet!
 
 
 ---
