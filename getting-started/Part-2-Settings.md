@@ -1,16 +1,15 @@
-aiphoria uses Excel files for storing scenario data. Main benefits for using Excel workbook is
-- Keeping file count at minimum = only one settings file 
-- Allows storing all required data within one file = one sheet for one type of data
-- Allows to do data validation in settings file = makes scenario configuration for user easier
-
-> NOTE: Scenario file format has changed slightly in aiphoria v1.1.0.
+> NOTE: **Scenario file format has changed slightly in aiphoria v1.1.0**
+>
+> **If this is your first time running aiphoria then feel free to skip this note section.**
+> **The example scenario provided by aiphoria in versions >= 1.1.0 is already updated.**
+> 
 > Old scenarios now contain columns that should be skipped when aiphoria reads the scenario file.
-> All other columns than those mentioned below must be marked as ignored. You can also check the updated scenario file [here](assets/example_scenario.zip)
+> All other columns than those mentioned below must be marked as ignored. You can also check the updated scenario file [here](assets/example_scenario.zip).
 > 
 > Fastest way to upgrade old scenario file is to follow these steps:
 > 1) Add parameter **version** to Settings-sheet with value **2**
-> 2) Change values for parameter **ignore_columns_processes** to **A,G,J,K,L,M,N**
-> 3) Change values for parameter **ignore_columns_flows** to **A,M,N**
+> 2) Change values for parameter **ignore_columns_processes** to **A,G,J,K,L,M,N** in Settings-sheet
+> 3) Change values for parameter **ignore_columns_flows** to **A,M,N** in Settings-sheet
 > 
 > Here is a list of columns that are required for Processes-sheet (order of columns is important!):
 > - Process
@@ -43,6 +42,11 @@ aiphoria uses Excel files for storing scenario data. Main benefits for using Exc
 > - (Optional, must came in pairs (part 2/2)) Second Indicator comment
 > - (Optional, must came in pairs (part 1/2)) ... 
 > - (Optional, must came in pairs (part 2/2)) ...
+
+aiphoria uses Excel files for storing scenario data. Main benefits for using Excel workbook is
+- Keeping file count at minimum = only one settings file 
+- Allows storing all required data within one file = one sheet for one type of data
+- Allows to do data validation in settings file = makes scenario configuration for user easier
 
 When getting to know how the data is defined it's easier to modify the existing scenario and then introduce changes.<br>
 The example scenario can be downloaded [here](https://github.com/EuropeanForestInstitute/aiphoria/wiki/assets/example_scenario.zip).<br>
@@ -96,6 +100,7 @@ These sheet names can be changed using parameters:
 
 | Parameter name                          | Is required? | Description                                                                                                                                                                                |
 |-----------------------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| version                                 | Yes          | Scenario file format number. Used to detect old scenario files.                                                                                                                            |
 | sheet_name_processes                    | Yes          | Sheet name that contains data for Processes, e.g. (Processes)                                                                                                                              |
 | ignore_columns_processes                | Yes          | Ignore Excel columns defined in the list when reading data from Processes sheet. Each column name must be separated by comma (',')                                                         |
 | skip_num_rows_processes                 | Yes          | Number of rows to skip when reading data for Processes (e.g. 2). NOTE: Header row must be the first row to read!                                                                           |
@@ -166,10 +171,7 @@ The most important columns in the example scenario file are as follows:
   - Process lifetime
   - Process will become stock if lifetime > 0
 <br><br>
-- Column G - Lifetime source
-  - Comment field about lifetime, can contain arbitrary text
-<br><br>
-- Column H - Distribution type
+- Column G - Distribution type
   - Stock distribution parameter (defines how stock "behaves")
   - Options:
     - Fixed
@@ -181,37 +183,22 @@ The most important columns in the example scenario file are as follows:
     - LandfillDecayWood
     - LandfillDecayPaper 
 <br><br>
-- Column I - Distribution parameters
+- Column H - Distribution parameters
   - Parameters for stock distribution function
 <br><br>
-- Column J - Wood content
+- Column I - Comment
   - Comment field, can contain arbitrary text
 <br><br>
-- Column K - Wood content source
-  - Comment field, can contain arbitrary text
-<br><br>
-- Column L - Density
-  - Comment field, can contain arbitrary text
-<br><br>
-- Column M - Density source
-  - Comment field, can contain arbitrary text
-<br><br>
-- Column N - Modelling status
-  - Comment field, can contain arbitrary text
-<br><br>
-- Column O - Comment
-  - Comment field, can contain arbitrary text
-<br><br>
-- Column P - Normalized X
+- Column J - Normalized X
   - Process normalized X position, can be left empty
   - NOTE: If "Process position"-sheet is defined then uses process position from that sheet
 <br><br>
-- Column Q - Normalized Y
+- Column K - Normalized Y
   - Process normalized Y position, can be left empty
   - This is overridden by position defined in Process position -sheet
   - NOTE: If "Process position"-sheet is defined then uses process position from that sheet
 <br><br>
-- Column R - Label shown in graph
+- Column L - Label shown in graph
   - Process label shown in network graph and in Sankey chart 
 <br><br>
     
@@ -287,13 +274,7 @@ Here is breakdown of columns in Flows-sheet:
 - Column L - Year
   - Year when flow happens
 <br><br>
-- Column M - Data source
-  - Comment field, can contain arbitrary text 
-<br><br>
-- Column N - Data source comment
-  - Comment field, can contain arbitrary text 
-<br><br>
-- Column O - Indicator name (here named as **Carbon (Mt)**)
+- Column M - Indicator name (here named as **Carbon (Mt)**)
   - Indicator name is defined by column title:
     - Indicator name is the part before parenthesis e.g. **Carbon**
     - Indicator unit is defined inside parenthesis e.g. **Mt**
@@ -304,7 +285,7 @@ Here is breakdown of columns in Flows-sheet:
     - Indicator name
     - Indicator comment
 <br><br>
-- Column P - Indicator name (here names as "Comment")
+- Column N - Indicator name (here names as "Comment")
   - Defines indicator comment
   - Comment field, can contain arbitrary text
 <br><br>
