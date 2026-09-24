@@ -261,10 +261,9 @@ Here is breakdown of columns in Flows-sheet:
 > - Second column is comment field
 > 
 > Error message is raised if indicator does not have the two required columns
-
-> NOTE:
-> DO NOT add any extra metadata columns after indicator columns in Flows-sheet. Indicators should always be the last 
-> columns in that sheet!
+>
+> **DO NOT add any extra metadata columns after indicator columns in Flows-sheet. Indicators should always be the last 
+> columns in that sheet!**
 
 
 ---
