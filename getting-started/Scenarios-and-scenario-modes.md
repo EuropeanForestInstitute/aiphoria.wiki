@@ -60,6 +60,7 @@ opposite change is applied)* columns. If you leave them empty, all sibling outfl
 Rules:
 - the source process must be connected to the target process by an outflow;
 - the processes that take the opposite change must be outflows of the same source process.
+- the sibling flows where opposite change is applied must be same type as source-to-target-flow
 
 Set *Apply to targets* to `FALSE` to change only the source-to-target flow and nothing else.
 

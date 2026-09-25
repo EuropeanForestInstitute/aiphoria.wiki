@@ -20,7 +20,7 @@ so you can use it as a template.
 | `start_year` | First year of the model |
 | `end_year` | Last year of the model (included) |
 | `detect_year_range` | `TRUE`: take the year range from the data instead of `start_year` / `end_year` |
-| `use_virtual_flows` | `TRUE`: add virtual flows where a process does not balance (unreported flows). See [[Processes, flows and stocks|Processes flows and stocks]]. |
+| `use_virtual_flows` | `TRUE`: add virtual flows where a process does not balance (unreported flows). See [[Processes, flows and stocks]]. |
 | `virtual_flows_epsilon` | Smallest imbalance (absolute difference between inflows and outflows) that creates a virtual flow, e.g. `0.1` |
 | `baseline_value_name` | Name of the baseline value, e.g. `Solid wood equivalent`. See [[Indicators]]. |
 | `baseline_unit_name` | Unit of the baseline value, e.g. `Mm3`. Used for relative flows in the exported results. |
