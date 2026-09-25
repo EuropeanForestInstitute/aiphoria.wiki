@@ -8,22 +8,22 @@ so you can use it as a template.
 
 # Required parameters
 
-| Parameter | Description |
-|---|---|
-| `version` | Scenario file format number. Use `2` for aiphoria ≥ 1.1.0 (see [[Upgrading from older versions]]). |
-| `sheet_name_processes` | Name of the sheet with processes, e.g. `Processes` |
-| `ignore_columns_processes` | Columns to skip in the Processes sheet, separated by commas, e.g. `A,G` |
-| `skip_num_rows_processes` | Rows to skip at the top of the Processes sheet (e.g. `2`). The header row must be the first row read. |
-| `sheet_name_flows` | Name of the sheet with flows, e.g. `Flows` |
-| `ignore_columns_flows` | Columns to skip in the Flows sheet, separated by commas |
-| `skip_num_rows_flows` | Rows to skip at the top of the Flows sheet (e.g. `2`). The header row must be the first row read. |
-| `start_year` | First year of the model |
-| `end_year` | Last year of the model (included) |
-| `detect_year_range` | `TRUE`: take the year range from the data instead of `start_year` / `end_year` |
-| `use_virtual_flows` | `TRUE`: add virtual flows where a process does not balance (unreported flows). See [[Processes, flows and stocks]]. |
-| `virtual_flows_epsilon` | Smallest imbalance (absolute difference between inflows and outflows) that creates a virtual flow, e.g. `0.1` |
-| `baseline_value_name` | Name of the baseline value, e.g. `Solid wood equivalent`. See [[Indicators]]. |
-| `baseline_unit_name` | Unit of the baseline value, e.g. `Mm3`. Used for relative flows in the exported results. |
+| Parameter | Description                                                                                                        |
+|---|--------------------------------------------------------------------------------------------------------------------|
+| `version` | Scenario file format number. Use `2` for aiphoria ≥ 1.1.0 (see [[Upgrading from older versions]]).                 |
+| `sheet_name_processes` | Name of the sheet with processes, e.g. `Processes`                                                                 |
+| `ignore_columns_processes` | Columns to skip in the Processes sheet, separated by commas, e.g. `A,G`                                            |
+| `skip_num_rows_processes` | Rows to skip at the top of the Processes sheet (e.g. `2`). The header row must be the first row read.              |
+| `sheet_name_flows` | Name of the sheet with flows, e.g. `Flows`                                                                         |
+| `ignore_columns_flows` | Columns to skip in the Flows sheet, separated by commas                                                            |
+| `skip_num_rows_flows` | Rows to skip at the top of the Flows sheet (e.g. `2`). The header row must be the first row read.                  |
+| `start_year` | First year of the model                                                                                            |
+| `end_year` | Last year of the model (included)                                                                                  |
+| `detect_year_range` | `TRUE`: take the year range from the data instead of `start_year` / `end_year`                                     |
+| `use_virtual_flows` | `TRUE`: add virtual flows where a process does not balance (unreported flows). See [[Processes flows and stocks]]. |
+| `virtual_flows_epsilon` | Smallest imbalance (absolute difference between inflows and outflows) that creates a virtual flow, e.g. `0.1`      |
+| `baseline_value_name` | Name of the baseline value, e.g. `Solid wood equivalent`. See [[Indicators]].                                      |
+| `baseline_unit_name` | Unit of the baseline value, e.g. `Mm3`. Used for relative flows in the exported results.                           |
 
 # Optional parameters
 
