@@ -15,6 +15,8 @@ indicator value = baseline value of the flow × conversion factor
 Carbon is the most common indicator, but you can add any quantity that is
 proportional to the amount of material, and as many indicators as you need.
 
+NOTE: indicators can be also thought as elements i.e., any extra quantity that can be derived with multiplying with the baseline value. 
+
 ## Why the unit looks "absolute" but the value looks like a share
 
 This is the most common point of confusion. In the Flows sheet:
