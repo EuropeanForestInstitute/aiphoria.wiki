@@ -87,12 +87,12 @@ next year (for example to recycling or incineration).
 | `LogNormal` | `stddev` | skewed spread, with a longer tail of long-lived products |
 | `FoldedNormal` | `stddev` | like Normal, without negative lifetimes |
 | `Weibull` | `shape`, `scale` | flexible shape, often used for buildings |
-| `Simple` | none | simple outflow without extra parameters |
+| `Simple` | none | first-order (exponential) decay, the same form as the IPCC method for harvested wood products. The same share of the remaining stock leaves every year: k = 1 / Lifetime, where *Lifetime* is the mean lifetime. For a half-life, enter Lifetime = 1.44 × half-life (rounded to a whole number) |
 | `LandfillDecayWood` | `condition` = `Dry`, `Wet`, or `Managed` | decay of wood in landfills |
 | `LandfillDecayPaper` | `condition` = `Dry`, `Wet`, or `Managed` | decay of paper in landfills |
 
 Write parameters as `name=value`, separated by commas when there are several, for example `stddev=1` or
-`shape=2.5, scale=40`.
+`shape=2.5, scale=40`. For `Simple`, *Lifetime* is the mean lifetime (decay constant k = 1/Lifetime), not the half-life. To use a half-life, enter Lifetime ≈ 1.44 × half-life.
 
 Lifetimes can change during the simulation (for example because buildings last longer in the future): see
 *Stock lifetime overrides* in [[Other sheets]].
@@ -104,6 +104,8 @@ Normally, everything that enters a stock process is added to the stock. With `pr
 stage leave the process in the same year instead of entering the stock.
 
 NOTE: this functionality supports a case that a flow e.g., trade flow instead of entering a stock process on a specific timestep/year, it skips it. That is useful in case when trade flows need to be represented in the system but should not be considered as part of the stock. 
+**NOTE on `Simple`.** The share of an inflow still in stock after *t* years is e^(−t / Lifetime). *Lifetime* is the mean lifetime, not the half-life (the IPCC reports half-lives).
+To use a half-life, convert it: Lifetime = half-life / ln(2) ≈ 1.44 × half-life, for example a half-life of 35 years → Lifetime 50. Lifetime must be a whole number, so very short half-lives (a few years) can only be approximated. Unlike the IPCC equation, which spreads the inflow over the year, aiphoria adds the whole inflow at once and decay starts the following year; for long-lived products the difference in stock is about 1%.
 
 ---
 Next: [[Indicators]]
