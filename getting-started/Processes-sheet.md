@@ -16,7 +16,7 @@ The column order matters. Columns listed in `ignore_columns_processes` (in the [
 | C | Process location | Location, e.g. `FI`, `Import`, `Export`. Part of the process ID. |
 | D | Process ID | `Name:Location`, e.g. `Sawmilling:FI`. Must be unique. The example file builds it with a formula. |
 | E | Transformation stage | Stage the process belongs to, e.g. `Source`, `First`, `Second`, `EoL`. Sets the colour in the graphs. |
-| F | Lifetime | Mean lifetime in years. `0` = not a stock; `> 0` = stock. |
+| F | Lifetime | Mean lifetime in years, as a whole number (decimals are cut off). `0` = not a stock; `> 0` = stock. |
 | G | Distribution type | Lifetime distribution of the stock: `Fixed`, `Normal`, `LogNormal`, `FoldedNormal`, `Weibull`, `Simple`, `LandfillDecayWood`, `LandfillDecayPaper` |
 | H | Distribution parameters | Parameters for the distribution as `name=value`, separated by commas, e.g. `stddev=1` or `shape=2.5, scale=40` |
 | I | Comment | Free text |
