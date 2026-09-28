@@ -89,18 +89,23 @@ next year (for example to recycling or incineration).
 | `LogNormal` | `stddev` | skewed spread, with a longer tail of long-lived products |
 | `FoldedNormal` | `stddev` | like Normal, without negative lifetimes |
 | `Weibull` | `shape`, `scale` | flexible shape, often used for buildings |
-| `Simple` | none | first-order (exponential) decay, the same form as the IPCC method for harvested wood products. The same share of the remaining stock leaves every year: k = 1 / Lifetime, where *Lifetime* is the mean lifetime. For a half-life, enter Lifetime = 1.44 × half-life (rounded to a whole number) |
+| `Simple` | none | first-order (exponential) decay: the same share of the remaining stock leaves every year (k = 1 / Lifetime). Same form as the IPCC decay for harvested wood products; see the note below the table |
 | `LandfillDecayWood` | `condition` = `Dry`, `Wet`, or `Managed` | decay of wood in landfills |
 | `LandfillDecayPaper` | `condition` = `Dry`, `Wet`, or `Managed` | decay of paper in landfills |
 
 Write parameters as `name=value`, separated by commas when there are several, for example `stddev=1` or
 `shape=2.5, scale=40`.
 
-**Note on `Simple`.** The share of an inflow still in stock after *t* years is e^(−t / Lifetime).
-*Lifetime* is the mean lifetime, not the half-life (the IPCC reports half-lives).
-To use a half-life, convert it: Lifetime = half-life / ln(2) ≈ 1.44 × half-life, for example a half-life of 35 years → Lifetime 50.
-Lifetime must be a whole number, so very short half-lives (a few years) can only be approximated.
-Unlike the IPCC equation, which spreads the inflow over the year, aiphoria adds the whole inflow at once and decay starts the following year; for long-lived products the difference in stock is about 1%.
+**Note on `Simple`.** `Simple` is a first-order decay function with a lifetime you choose. The share of an inflow
+still in stock after *t* years is e^(−t / Lifetime), so the same share of the remaining stock leaves every year.
+
+- *Lifetime* is the **mean lifetime**, not the half-life. If your data give a half-life (as the IPCC does), convert
+  it: Lifetime = half-life / ln(2) ≈ 1.44 × half-life, for example a half-life of 35 years → Lifetime 50.
+- *Lifetime* is a whole number and decimals are cut off (2.9 becomes 2), so round the converted value yourself.
+- `Simple` has the same form as the IPCC first-order decay for harvested wood products, but it does not reproduce
+  the IPCC values exactly: aiphoria adds the whole inflow of a year to the stock at once, while the IPCC equation
+  spreads it over the year. The difference in stock is roughly 1 / (2 × Lifetime): about 0.5% for a lifetime of
+  100 years, 1% for 50 years, 5% for 10 years, and around 20% for 2–3 years.
 
 Lifetimes can change during the simulation (for example because buildings last longer in the future): see
 *Stock lifetime overrides* in [[Other sheets]].
