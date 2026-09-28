@@ -92,7 +92,7 @@ next year (for example to recycling or incineration).
 | `LandfillDecayPaper` | `condition` = `Dry`, `Wet`, or `Managed` | decay of paper in landfills |
 
 Write parameters as `name=value`, separated by commas when there are several, for example `stddev=1` or
-`shape=2.5, scale=40`. For `Simple`, *Lifetime* is the mean lifetime (decay constant k = 1/Lifetime), not the half-life. To use a half-life, enter Lifetime ≈ 1.44 × half-life. 
+`shape=2.5, scale=40`.
 
 **Note on `Simple`.** The share of an inflow still in stock after *t* years is e^(−t / Lifetime).
 *Lifetime* is the mean lifetime, not the half-life (the IPCC reports half-lives).
