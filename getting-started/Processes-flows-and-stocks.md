@@ -72,7 +72,9 @@ A **stock** is a process that keeps material for some time, for example wood in 
 
 - A process becomes a stock when its **lifetime** is greater than 0 in the [[Processes sheet]].
 - A process with lifetime 0 is not a stock: whatever goes in comes out in the same year.
-- The lifetime must be shorter than the length of the simulation.
+- The lifetime can be longer than the simulation. Note that every stock starts empty in the first year, so for
+  long-lived products start the simulation early enough (or include historical inflows) to avoid underestimating
+  the stock in the first years.
 
 For every stock, aiphoria uses ODYM's `DynamicStockModel`. Each year's inflow is a new **cohort**; the **lifetime
 distribution** decides when each cohort leaves the stock. The outflow of a stock becomes a normal flow again in the
