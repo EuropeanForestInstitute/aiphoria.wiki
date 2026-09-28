@@ -7,7 +7,6 @@ Here are common messages and what to do.
 | `Not even number of indicator columns …` | An indicator is missing its comment column, or an extra column follows the indicators | Each indicator needs two columns (factor, comment), and they must be the last columns of the Flows sheet. See [[Indicators]]. |
 | A flow's source or target process is not found | The process ID in the Flows (or Scenarios) sheet does not match the Processes sheet | Check spelling and the `Name:Location` format. Avoid spaces in names. |
 | Stock distribution parameters are missing or invalid | The distribution type needs parameters that are empty or written wrongly | Use `name=value`, e.g. `stddev=1` or `shape=2.5, scale=40`. See [[Processes sheet]]. |
-| Stock lifetime is greater than the length of the simulation | Lifetime is longer than `end_year − start_year` | Shorten the lifetime or extend the year range. |
 | Error about the `version` parameter, or columns read in the wrong place | Scenario file made with aiphoria < 1.1.0 | See [[Upgrading from older versions]]. |
 | `Directory … already exists` when running the example | The output folder is still there from an earlier run | Use `remove_existing_output_dir=True`, or choose another folder. |
 | Path must be absolute | `run_example` was given a relative path | Give the full path, e.g. `C:\results\aiphoria_example`. |
