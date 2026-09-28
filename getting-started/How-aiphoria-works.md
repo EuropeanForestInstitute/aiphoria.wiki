@@ -49,7 +49,7 @@ again. See [[Scenarios and scenario modes]].
 
 Each year is a separate flow system: only flows with the same year are solved together. You do not need to give data
 for every year. aiphoria can fill in missing years automatically (see `fill_missing_absolute_flows`,
-`fill_missing_relative_flows`, and `fill_method` in the [[Settings sheet]]).
+`fill_missing_relative_flows`, and `fill_method` in the [[Settings sheet]]). You can consider each year as a different timestep, in case a different time-explicit timestep is relevant for your model. 
 
 NOTE: check for flows carefully, in some cases, for example flows that represent trade flows will be repeated at every timestep/year if not defined in the input file for the specific timestep/year. 
 
