@@ -104,7 +104,7 @@ Normally, everything that enters a stock process is added to the stock. With `pr
 stage leave the process in the same year instead of entering the stock.
 
 NOTE: this functionality supports a case that a flow e.g., trade flow instead of entering a stock process on a specific timestep/year, it skips it. That is useful in case when trade flows need to be represented in the system but should not be considered as part of the stock. 
-**NOTE on `Simple`.** The share of an inflow still in stock after *t* years is e^(−t / Lifetime). *Lifetime* is the mean lifetime, not the half-life (the IPCC reports half-lives).
+NOTE on `Simple`:** The share of an inflow still in stock after *t* years is e^(−t / Lifetime). *Lifetime* is the mean lifetime, not the half-life (the IPCC reports half-lives).
 To use a half-life, convert it: Lifetime = half-life / ln(2) ≈ 1.44 × half-life, for example a half-life of 35 years → Lifetime 50. Lifetime must be a whole number, so very short half-lives (a few years) can only be approximated. Unlike the IPCC equation, which spreads the inflow over the year, aiphoria adds the whole inflow at once and decay starts the following year; for long-lived products the difference in stock is about 1%.
 
 ---
